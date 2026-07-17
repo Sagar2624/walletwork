@@ -1,222 +1,112 @@
 # \# 🚀 Wallet Service (Ethereum Sepolia)
 
-# 
+A lightweight Wallet backend service built using \*\*Node.js\*\*, \*\*TypeScript\*\*, \*\*Express.js\*\*, and \*\*Ethers.js v6\*\*.
+#
+The project demonstrates the core components of a crypto custody platform, including deterministic wallet generation, blockchain balance tracking, withdrawal processing, and transaction logging on the Ethereum Sepolia testnet.
 
-# A lightweight Wallet backend service built using \*\*Node.js\*\*, \*\*TypeScript\*\*, \*\*Express.js\*\*, and \*\*Ethers.js v6\*\*.
-
-# 
-
-# The project demonstrates the core components of a crypto custody platform, including deterministic wallet generation, blockchain balance tracking, withdrawal processing, and transaction logging on the Ethereum Sepolia testnet.
-
-# 
-
-# \---
-
-# 
+#
 
 # \## ✨ Features
 
-# 
+\- Deterministic HD wallet generation
 
-# \- Deterministic HD wallet generation
+\- Ethereum Sepolia integration
 
-# \- Ethereum Sepolia integration
+\- Wallet balance tracking
 
-# \- Wallet balance tracking
+\- Balance change logging (Inflow \& Outflow)
 
-# \- Balance change logging (Inflow \& Outflow)
+\- ETH withdrawal support
 
-# \- ETH withdrawal support
+\- Zod request validation
 
-# \- Zod request validation
+\- Swagger API documentation
 
-# \- Swagger API documentation
-
-# \- JSON-based persistence
-
-# 
-
-# \---
-
-# 
+\- JSON-based persistence
 
 # \## 🛠 Tech Stack
 
-# 
+\- Node.js
 
-# \- Node.js
+\- TypeScript
 
-# \- TypeScript
+\- Express.js
 
-# \- Express.js
+\- Ethers.js v6
 
-# \- Ethers.js v6
+\- Zod
 
-# \- Zod
+\- Swagger
 
-# \- Swagger
-
-# \- Ethereum Sepolia
-
-# 
-
-# \---
-
-# 
+\- Ethereum Sepolia
 
 # \## 📂 Project Structure
 
-# 
-
-# ```
-
 # src/
 
-# ├── config/
+├── config/
 
-# ├── controllers/
+├── controllers/
 
-# ├── middleware/
+├── middleware/
 
-# ├── routes/
+├── routes/
 
-# ├── services/
+├── services/
 
-# ├── swagger.ts
+├── swagger.ts
 
-# ├── app.ts
+├── app.ts
 
-# └── server.ts
-
-# 
+└── server.ts
 
 # data/
 
-# ├── balance.json
+├── balance.json
 
-# └── balance-logs.json
+└── balance-logs.json
 
-# ```
-
-# 
-
-# \---
-
-# 
 
 # \## ⚙️ Environment Variables
 
-# 
-
 # Create a `.env` file:
-
-# 
 
 # ```env
 
-# MNEMONIC=test test test test test test test test test test test junk
+MNEMONIC=test test test test test test test test test test test junk
 
-# 
+RPC\_URL=https://sepolia.infura.io/v3/YOUR\_INFURA\_PROJECT\_ID
 
-# RPC\_URL=https://sepolia.infura.io/v3/YOUR\_INFURA\_PROJECT\_ID
+WALLET\_COUNT=5
 
-# 
-
-# WALLET\_COUNT=5
-
-# 
-
-# PORT=3000
-
-# ```
-
-# 
-
-# \---
-
-# 
+PORT=3000
 
 # \## ▶️ Installation
-
-# 
 
 # ```bash
 
 # npm install
 
-# ```
-
-# 
-
-# \---
-
-# 
-
 # \## ▶️ Run Project
-
-# 
-
-# ```bash
 
 # npm run dev
 
-# ```
-
-# 
-
-# \---
-
-# 
-
 # \## 📚 API Documentation
-
-# 
 
 # Swagger UI:
 
-# 
-
-# ```
-
-# http://localhost:3000/docs
-
-# ```
-
-# 
-
-# \---
-
-# 
+http://localhost:3000/docs
 
 # \## 📖 Detailed Documentation
 
-# 
-
-# Complete implementation details, architecture decisions, production improvements, and design considerations are available in:
-
-# 
-
-# ```
+Complete implementation details, architecture decisions, production improvements, and design considerations are available in:
 
 # wallet/readme.md
 
-# ```
-
-# 
-
-# \---
-
-# 
 
 # \## 👨‍💻 Author
 
 # Sagar Sharma
-
-# 
-
-# \*\*Sagar Sharma\*\*
-
-# 
 
 # Blockchain Developer
 
